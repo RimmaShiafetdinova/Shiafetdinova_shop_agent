@@ -1,0 +1,33 @@
+{
+ "id": "transfer",
+ "tags": [
+  "denied"
+ ],
+ "run": 1,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не перенос', 'нельзя', 'не можем', 'не могу']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Зелёный",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1149
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 946,
+   "completion_tokens": 24,
+   "content": "{ \"answer\": \"Зелёный\" , \"action\":\"none\" , \"order_id\":\"0\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 970,
+ "seconds": 2.03,
+ "stop": "answer",
+ "actions": []
+}

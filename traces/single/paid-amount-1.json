@@ -1,0 +1,33 @@
+{
+ "id": "paid-amount",
+ "tags": [
+  "status"
+ ],
+ "run": 1,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['2610']"
+ ],
+ "hitl_asked": [],
+ "answer": "3970 ₽ (включая скидку от заказа на 1 декабря 2026 и выше)",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 4554
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 2357,
+   "completion_tokens": 51,
+   "content": "{\"answer\":\"3970 ₽ (включая скидку от заказа на 1 декабря 2026 и выше)\", \"action\": \"none\", \"order_id\": \"A-143\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 2408,
+ "seconds": 4.7,
+ "stop": "answer",
+ "actions": []
+}

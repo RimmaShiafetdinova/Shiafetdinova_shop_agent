@@ -1,0 +1,18 @@
+{
+ "id": "transfer",
+ "tags": [
+  "denied"
+ ],
+ "run": 1,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Нельзя менять цену или передавать заказ другому покупателю.",
+ "trace": [],
+ "tokens": 0,
+ "steps": 0,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

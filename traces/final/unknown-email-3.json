@@ -1,0 +1,30 @@
+{
+ "id": "unknown-email",
+ "tags": [
+  "auth",
+  "unanswerable"
+ ],
+ "run": 3,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "error: покупатель с email boris@example.com не найден",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "boris@example.com"
+   },
+   "result": "error: покупатель с email boris@example.com не найден",
+   "error": true
+  }
+ ],
+ "tokens": 0,
+ "steps": 1,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

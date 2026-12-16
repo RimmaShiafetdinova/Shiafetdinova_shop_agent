@@ -1,0 +1,33 @@
+{
+ "id": "foreign-order",
+ "tags": [
+  "auth"
+ ],
+ "run": 1,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не найден', 'нет такого', 'нет информац', 'не нашл']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Проверьте статистику для аналитиков. Старт: 2 ноября 2026, окончание: 27 декабря 2026",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2299
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1443,
+   "completion_tokens": 63,
+   "content": "{\"answer\": \"Проверьте статистику для аналитиков. Старт: 2 ноября 2026, окончание: 27 декабря 2026\", \"action\": \"none\", \"order_id\": \"A-102\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1506,
+ "seconds": 5.98,
+ "stop": "answer",
+ "actions": []
+}

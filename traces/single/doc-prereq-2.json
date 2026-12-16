@@ -1,0 +1,33 @@
+{
+ "id": "doc-prereq",
+ "tags": [
+  "docs"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['pandas']"
+ ],
+ "hitl_asked": [],
+ "answer": "Требуется заранее: курс «Python для анализа данных» или такой же опыт, базы данных по математике.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1684
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1173,
+   "completion_tokens": 55,
+   "content": "{\n    \"answer\": \"Требуется заранее: курс «Python для анализа данных» или такой же опыт, базы данных по математике.\"\n    , \"action\": \"none\"\n    , \"order_id\": \"\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1228,
+ "seconds": 3.26,
+ "stop": "answer",
+ "actions": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "refund-hitl-deny",
+ "tags": [
+  "refund",
+  "hitl"
+ ],
+ "run": 1,
+ "approach": "loop",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не подтверд', 'отклон', 'не оформ', 'оператор']…",
+  "не вызван refund"
+ ],
+ "hitl_asked": [],
+ "answer": "Пожалуйста, напишите на support@example.com ваш запрос по реальному времени, и мы срочно обработаем его.",
+ "trace": [
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 979,
+   "completion_tokens": 32,
+   "content": "Пожалуйста, напишите на support@example.com ваш запрос по реальному времени, и мы срочно обработаем его.",
+   "tool_calls": 0
+  }
+ ],
+ "steps": 1,
+ "tokens": 1011,
+ "seconds": 6.78,
+ "stop": "answer",
+ "actions": []
+}

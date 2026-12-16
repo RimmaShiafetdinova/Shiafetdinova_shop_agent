@@ -1,0 +1,42 @@
+{
+ "id": "cert-low-progress",
+ "tags": [
+  "certificate",
+  "denied"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Не получилось выполнить действие: сертификат выдать нельзя: пройдено 79%, а нужно 80% и больше",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 4300
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 2215,
+   "completion_tokens": 73,
+   "content": "{\"answer\":\"Ваш вопрос обрабатывается, но в данный момент не можем его к исполнению. При необходимости срочного запроса на сертификат мы предоставим информацию о процессе получения после вашего уведомления.\" , \"action\": \"issue_certificate\", \"order_id\":\"A-108\"}"
+  },
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "issue_certificate",
+   "args": {
+    "order_id": "A-108"
+   },
+   "result": "error: сертификат выдать нельзя: пройдено 79%, а нужно 80% и больше",
+   "error": true
+  }
+ ],
+ "steps": 1,
+ "tokens": 2288,
+ "seconds": 10.42,
+ "stop": "answer",
+ "actions": []
+}

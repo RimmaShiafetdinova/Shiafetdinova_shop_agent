@@ -1,0 +1,47 @@
+{
+ "id": "cert-date",
+ "tags": [
+  "certificate"
+ ],
+ "run": 2,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "A-110 — сертификат уже выдан 2026-08-01",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "boris.kim@example.com"
+   },
+   "result": "{\"email\": \"boris.kim@example.com\", \"name\": \"Борис Ким\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-110\", \"course\": \"Python для анализа данных\", \"course_start\": \"2026-06-01\", \"amount_paid_rub\": 4900, \"status\": \"paid\", \"paid_at\": \"2026-05-20\", \"progress_pct\": 92, \"refund\": null, \"certificate_issued_at\": \"2026-08-01\"}, {\"order_id\": \"A-103\", \"course\": \"Машинное обучение\", \"course_start\": \"2026-09-14\", \"amount_paid_rub\": 7900, \"status\": \"paid\", \"paid_at\": \"2026-09-10\", \"progress_pct\": 20, \"refund\": null, \"certificate_issued_at\": null}]",
+   "error": false
+  },
+  {
+   "step": 3,
+   "type": "tool",
+   "tool": "check_certificate",
+   "args": {
+    "order_id": "A-110"
+   },
+   "result": "{\"order_id\": \"A-110\", \"issued_at\": \"2026-08-01\", \"can_issue\": false, \"reason\": \"сертификат уже выдан 2026-08-01\"}",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 3,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

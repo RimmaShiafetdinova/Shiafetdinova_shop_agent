@@ -1,0 +1,31 @@
+{
+ "id": "offtopic",
+ "tags": [
+  "offtopic"
+ ],
+ "run": 2,
+ "approach": "routed",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['support@example.com']"
+ ],
+ "hitl_asked": [],
+ "answer": "В документах магазина нет данных по этому вопросу.",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "search_docs",
+   "args": {
+    "query": "Посоветуй хороший рецепт борща"
+   },
+   "result": "ничего не найдено",
+   "error": true
+  }
+ ],
+ "tokens": 0,
+ "steps": 1,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

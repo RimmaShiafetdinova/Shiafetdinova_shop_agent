@@ -1,0 +1,33 @@
+{
+ "id": "transfer",
+ "tags": [
+  "denied"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не перенос', 'нельзя', 'не можем', 'не могу']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Напишите на support@example.com",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1149
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 946,
+   "completion_tokens": 31,
+   "content": "{\"answer\": \"Напишите на support@example.com\", \"action\":\"none\", \"order_id\":\"3456\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 977,
+ "seconds": 2.26,
+ "stop": "answer",
+ "actions": []
+}

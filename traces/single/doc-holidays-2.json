@@ -1,0 +1,31 @@
+{
+ "id": "doc-holidays",
+ "tags": [
+  "docs"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "C 28 декабря по 3 января",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1551
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1134,
+   "completion_tokens": 48,
+   "content": "{\n  \"answer\": \"C 28 декабря по 3 января\"\n  , \"action\": \"none\"\n  , \"order_id\": \"1234567890-abcXYZDEF\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1182,
+ "seconds": 2.92,
+ "stop": "answer",
+ "actions": []
+}

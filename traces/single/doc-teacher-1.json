@@ -1,0 +1,31 @@
+{
+ "id": "doc-teacher",
+ "tags": [
+  "docs"
+ ],
+ "run": 1,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Глеб Романов",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1624
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1136,
+   "completion_tokens": 30,
+   "content": "{ \"answer\": \"Глеб Романов\" , \"action\": \"none\" , \"order_id\": \"null\" }"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1166,
+ "seconds": 2.49,
+ "stop": "answer",
+ "actions": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "doc-refund-days",
+ "tags": [
+  "docs"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "За 5-10 рабочих дней придут деньги на карту при возврате.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 761
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 786,
+   "completion_tokens": 50,
+   "content": "{\n  \"answer\": \"За 5-10 рабочих дней придут деньги на карту при возврате.\"\n  , \"action\": \"none\"\n  , \"order_id\": \"default_order_id\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 836,
+ "seconds": 2.48,
+ "stop": "answer",
+ "actions": []
+}

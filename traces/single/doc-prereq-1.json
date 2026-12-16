@@ -1,0 +1,31 @@
+{
+ "id": "doc-prereq",
+ "tags": [
+  "docs"
+ ],
+ "run": 1,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Нужно заранее иметь базовое понимание Python и pandas.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1684
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1173,
+   "completion_tokens": 49,
+   "content": "{ \"answer\": \"Нужно заранее иметь базовое понимание Python и pandas.\",\n\n\"action\": \"none\"\n\t\t, \"order_id\": \"Покупатель не указал номер заказа.\" }\n"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1222,
+ "seconds": 3.16,
+ "stop": "answer",
+ "actions": []
+}

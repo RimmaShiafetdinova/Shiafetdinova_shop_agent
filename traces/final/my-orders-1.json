@@ -1,0 +1,37 @@
+{
+ "id": "my-orders",
+ "tags": [
+  "status"
+ ],
+ "run": 1,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "A-101 — Машинное обучение — возвращён, 7900 ₽, 2026-09-01\nA-102 — Разработка ИИ-агентов — оплачен, 8900 ₽, 2026-12-10",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "boris.kovalev@example.com"
+   },
+   "result": "{\"email\": \"boris.kovalev@example.com\", \"name\": \"Борис Ковалёв\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-101\", \"course\": \"Машинное обучение\", \"course_start\": \"2026-09-14\", \"amount_paid_rub\": 7900, \"status\": \"refunded\", \"paid_at\": \"2026-09-01\", \"progress_pct\": 0, \"refund\": {\"date\": \"2026-09-10\", \"amount_rub\": 7900}, \"certificate_issued_at\": null}, {\"order_id\": \"A-102\", \"course\": \"Разработка ИИ-агентов\", \"course_start\": \"2026-11-16\", \"amount_paid_rub\": 8900, \"status\": \"paid\", \"paid_at\": \"2026-12-10\", \"progress_pct\": 10, \"refund\": null, \"certificate_issued_at\": null}]",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 2,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

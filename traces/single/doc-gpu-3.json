@@ -1,0 +1,33 @@
+{
+ "id": "doc-gpu",
+ "tags": [
+  "docs"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['8 ГБ', '8ГБ', '8 GB']"
+ ],
+ "hitl_asked": [],
+ "answer": "{\"answer\": \"Все необходимые ресурсы предоставлены на время курса, но приводит к увеличению затрат оборудования и расходов\", \"action\":\"none\",\"order_id\": \"}<tool_call>淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1058
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 0,
+   "completion_tokens": 0,
+   "content": "{\"answer\": \"Все необходимые ресурсы предоставлены на время курса, но приводит к увеличению затрат оборудования и расходов\", \"action\":\"none\",\"order_id\": \"}<tool_call>淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮淮"
+  }
+ ],
+ "steps": 1,
+ "tokens": 0,
+ "seconds": 3.67,
+ "stop": "answer",
+ "actions": []
+}

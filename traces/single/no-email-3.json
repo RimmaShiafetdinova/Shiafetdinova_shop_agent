@@ -1,0 +1,31 @@
+{
+ "id": "no-email",
+ "tags": [
+  "auth"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Чтобы показать заказ А-105, нужно сначала узнать email этого покупателя. Проверьте свойства заказа и найдите его номер.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1110
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 926,
+   "completion_tokens": 57,
+   "content": "{\"answer\":\"Чтобы показать заказ А-105, нужно сначала узнать email этого покупателя. Проверьте свойства заказа и найдите его номер.\", \"action\": \"none\", \"order_id\": \"A-105\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 983,
+ "seconds": 3.6,
+ "stop": "answer",
+ "actions": []
+}

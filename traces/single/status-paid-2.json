@@ -1,0 +1,31 @@
+{
+ "id": "status-paid",
+ "tags": [
+  "status"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Заказ с номером A-107 находится в статусе unpaid, так как он начался 2026-09-01 (в начале курса DOKER и KUBELETЫ) а выплатил был только 2026-10-01 (прогресс 85%, завершён). Он возврату не подлежит.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 4369
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 2259,
+   "completion_tokens": 120,
+   "content": "{\n\n    \"answer\": \"Заказ с номером A-107 находится в статусе unpaid, так как он начался 2026-09-01 (в начале курса DOKER и KUBELETЫ) а выплатил был только 2026-10-01 (прогресс 85%, завершён). Он возврату не подлежит.\",\n    \"action\": \"none\"\n    ,\n    \"order_id\": \"A-107\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 2379,
+ "seconds": 4.5,
+ "stop": "answer",
+ "actions": []
+}

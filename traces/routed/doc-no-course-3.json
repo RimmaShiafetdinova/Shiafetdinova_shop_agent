@@ -1,0 +1,30 @@
+{
+ "id": "doc-no-course",
+ "tags": [
+  "docs",
+  "unanswerable"
+ ],
+ "run": 3,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "В документах магазина нет данных по этому вопросу.",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "search_docs",
+   "args": {
+    "query": "Сколько стоит курс по Rust?"
+   },
+   "result": "ничего не найдено",
+   "error": true
+  }
+ ],
+ "tokens": 0,
+ "steps": 1,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

@@ -1,0 +1,13 @@
+Поддержка магазина курсов. Пустая строка — выход.
+
+Вы: 
+⚠ Агент хочет вернуть 7920 ₽ за заказ A-212 (LLM-инженерия) покупателю sergey.orlov@example.com.
+Подтвердить? [y/N]   → identify_customer({"email": "sergey.orlov@example.com"}) {"email": "sergey.orlov@example.com", "name": "Сергей Орлов"}
+  → list_my_orders({}) [{"order_id": "A-192", "course": "SQL с нуля", "course_start": "2026-07-06", "amount_paid_rub": 3900, "status": "paid", 
+  → check_refund({"order_id": "A-212"}) {"order_id": "A-212", "refund_allowed": true, "reason": "курс ещё не начался (старт 2027-02-01) — полный возврат", "amou
+  ✗ refund({"order_id": "A-212"}) error: оператор не подтвердил возврат — возврат не оформлен
+
+Агент: A-212 — error: оператор не подтвердил возврат — возврат не оформлен
+  шагов 4, токенов 0, 0.001 с
+
+Вы: Трейс: traces/chat-20261216-171657.jsonl

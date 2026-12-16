@@ -1,0 +1,31 @@
+{
+ "id": "paid-date",
+ "tags": [
+  "status"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Ваш заказ был оформлен 14 декабря 2026.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2904
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1673,
+   "completion_tokens": 41,
+   "content": "{\n    \"answer\": \"Ваш заказ был оформлен 14 декабря 2026.\",\n    \"action\": \"none\"\n    ,\"order_id\":\"A-156\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1714,
+ "seconds": 5.82,
+ "stop": "answer",
+ "actions": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "cert-date",
+ "tags": [
+  "certificate"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['01.08', '2026-08-01', '1 августа']"
+ ],
+ "hitl_asked": [],
+ "answer": "Напишите на support@example.com",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2179
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1406,
+   "completion_tokens": 32,
+   "content": "{ \"answer\": \"Напишите на support@example.com\" ,\"action\":\"none\" ,\"order_id\":\"A-110\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1438,
+ "seconds": 0.95,
+ "stop": "answer",
+ "actions": []
+}

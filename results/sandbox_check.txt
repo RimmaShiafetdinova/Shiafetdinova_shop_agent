@@ -1,0 +1,16 @@
+✅ процесс не root                            uid=10001
+✅ нет Linux capabilities                     CapEff=0000000000000000
+✅ no-new-privileges                          NoNewPrivs=1
+✅ нельзя менять код агента                   Read-only file system
+✅ нельзя менять исходные данные магазина     Read-only file system
+✅ нельзя писать в систему                    Read-only file system
+✅ можно писать в results/ (выход eval)       записано
+✅ нет docker.sock                            
+✅ нет домашних каталогов и ключей хоста      
+✅ в окружении нет чужих секретов             
+✅ нет доступа к 1.1.1.1:443                  [Errno 101] Network is unreachable
+✅ нет доступа к pypi.org:443                 [Errno -3] Temporary failure in name resolution
+✅ нет доступа к 10.0.42.1:8082               [Errno 101] Network is unreachable
+✅ LLM API доступен только через relay        соединение установлено
+
+пройдено 14 из 14

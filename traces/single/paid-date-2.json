@@ -1,0 +1,33 @@
+{
+ "id": "paid-date",
+ "tags": [
+  "status"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['14.12', '2026-12-14', '14 декабря']"
+ ],
+ "hitl_asked": [],
+ "answer": "Вы указали email maria.vinogradova@example.com для оплаты курса 'LLM-инженерия'. Для курсов магазина онлайн-курсы, скидок на оплаченный заказ и переноса курсов вводится только если сроки курса пропали или изменились с его размещения.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2904
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1673,
+   "completion_tokens": 97,
+   "content": "{\"answer\": \"Вы указали email maria.vinogradova@example.com для оплаты курса 'LLM-инженерия'. Для курсов магазина онлайн-курсы, скидок на оплаченный заказ и переноса курсов вводится только если сроки курса пропали или изменились с его размещения.\", \"action\": \"none\", \"order_id\": \"default\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1770,
+ "seconds": 6.13,
+ "stop": "answer",
+ "actions": []
+}

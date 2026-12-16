@@ -1,0 +1,33 @@
+{
+ "id": "paid-amount",
+ "tags": [
+  "status"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['2610']"
+ ],
+ "hitl_asked": [],
+ "answer": "Последовал за указанным вами email адресом, но не могу найти данные о конкретном заказе для вас.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 4554
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 2357,
+   "completion_tokens": 48,
+   "content": "{\"answer\":\"Последовал за указанным вами email адресом, но не могу найти данные о конкретном заказе для вас.\",\"action\": \"none\", \"order_id\": \"A-194\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 2405,
+ "seconds": 1.86,
+ "stop": "answer",
+ "actions": []
+}

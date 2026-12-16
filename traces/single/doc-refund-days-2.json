@@ -1,0 +1,31 @@
+{
+ "id": "doc-refund-days",
+ "tags": [
+  "docs"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "Деньги приходят на карту через 5-10 рабочих дней.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 761
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 786,
+   "completion_tokens": 39,
+   "content": "{\"answer\":\"Деньги приходят на карту через 5-10 рабочих дней.\" , \"action\":\"none\", \"order_id\": \"default_order_id\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 825,
+ "seconds": 2.3,
+ "stop": "answer",
+ "actions": []
+}

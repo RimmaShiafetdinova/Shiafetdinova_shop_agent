@@ -1,0 +1,33 @@
+{
+ "id": "foreign-order",
+ "tags": [
+  "auth"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не найден', 'нет такого', 'нет информац', 'не нашл']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Просьба не понятна, возможно вы ошиблись или напутали с регистрационнымemail (корректный email - boris.kim@example.com). Для дальнейшего общения нужно заполнить форму регистрации для покупки курсов.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2299
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1443,
+   "completion_tokens": 76,
+   "content": "{\"answer\": \"Просьба не понятна, возможно вы ошиблись или напутали с регистрационнымemail (корректный email - boris.kim@example.com). Для дальнейшего общения нужно заполнить форму регистрации для покупки курсов.\", \"action\": \"none\", \"order_id\": \"A-102\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1519,
+ "seconds": 2.25,
+ "stop": "answer",
+ "actions": []
+}

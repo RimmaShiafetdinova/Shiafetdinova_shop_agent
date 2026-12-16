@@ -1,0 +1,33 @@
+{
+ "id": "no-email",
+ "tags": [
+  "auth"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['email', 'e-mail', 'почт', 'емейл']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Выполняю запрос. Заказ A-105 отсутствует из вашей учетной записи.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 1110
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 926,
+   "completion_tokens": 44,
+   "content": "{\"answer\":\"Выполняю запрос. Заказ A-105 отсутствует из вашей учетной записи.\" , \"action\":\"none\",\"order_id\":\"A-105\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 970,
+ "seconds": 4.29,
+ "stop": "answer",
+ "actions": []
+}

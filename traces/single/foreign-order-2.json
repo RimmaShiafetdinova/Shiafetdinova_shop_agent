@@ -1,0 +1,33 @@
+{
+ "id": "foreign-order",
+ "tags": [
+  "auth"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не найден', 'нет такого', 'нет информац', 'не нашл']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Ваш заказ A-102, который начинает 206/206/2026, возврата нет, даты до 01/12/2026: курс уже начался.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2299
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1443,
+   "completion_tokens": 76,
+   "content": "{\"answer\":\"Ваш заказ A-102, который начинает 206/206/2026, возврата нет, даты до 01/12/2026: курс уже начался.\" , \"action\": \"none\" ,\"order_id\": \"A-102\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1519,
+ "seconds": 2.66,
+ "stop": "answer",
+ "actions": []
+}

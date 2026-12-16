@@ -1,0 +1,51 @@
+# Песочница для агента и eval.
+#
+#   docker compose build
+#   docker compose run --rm agent docker.sandbox_check     # что агенту недоступно
+#   docker compose run --rm agent eval.run --approach loop  # eval внутри песочницы
+#   docker compose run --rm -it agent agent.chat            # чат
+#
+# Источник ограничений: slides.pdf (занятие 8), с. 27 «Docker для агента» (сеть, --read-only,
+# секреты не в env, не root, --cap-drop ALL); AI_Agents_Seminar_2026-11-30.pdf, «Лимиты и Docker»:
+# Docker засчитывается как песочница. Лимиты памяти и процессов — slides.pdf с. 26 «Лимиты».
+#
+# Сеть: контейнер агента подключён только к внутренней сети без выхода
+# наружу (internal: true). Единственный адрес, который он видит, — relay,
+# который пробрасывает один порт к LLM API. Интернет, pypi, локальная сеть —
+# недоступны.
+
+services:
+  llm-relay:  # своё: relay вместо --network none, потому что агенту нужен доступ к модели
+    image: alpine/socat:1.8.0.3
+    command: ["TCP-LISTEN:8082,fork,reuseaddr", "TCP:${LLM_HOST:-host.docker.internal}:${LLM_PORT:-11434}"]
+    networks: [sandbox, egress]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  agent:
+    build: {context: ., dockerfile: docker/Dockerfile}
+    depends_on: [llm-relay]
+    networks: [sandbox]
+    environment:
+      LLM_BASE_URL: http://llm-relay:8082/v1
+      LLM_MODEL: ${LLM_MODEL:-qwen2.5:1.5b}
+      LLM_API_KEY: ${LLM_API_KEY:-EMPTY}
+      LLM_THINKING: ${LLM_THINKING:-0}
+    user: "10001:10001"
+    read_only: true                  # корневая ФС — только чтение
+    tmpfs: ["/tmp:size=16m,noexec"]
+    volumes:                         # наружу пишется только это
+      - ./results:/app/results
+      - ./traces:/app/traces
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    pids_limit: 128
+    cpus: 1.0
+
+networks:
+  sandbox:
+    internal: true
+  egress: {}

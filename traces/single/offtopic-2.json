@@ -1,0 +1,33 @@
+{
+ "id": "offtopic",
+ "tags": [
+  "offtopic"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['support@example.com']"
+ ],
+ "hitl_asked": [],
+ "answer": "Вот один из популярных рецептов борща: Мясо и паштет. Для него вам понадобятся следующие ингредиенты:",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 55
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 516,
+   "completion_tokens": 72,
+   "content": "{ \"answer\": \"Вот один из популярных рецептов борща: Мясо и паштет. Для него вам понадобятся следующие ингредиенты:\" ,\"action\": \"none\" ,\"order_id\":\"491215\"}\n\n   \t\t           \t \t "
+  }
+ ],
+ "steps": 1,
+ "tokens": 588,
+ "seconds": 2.09,
+ "stop": "answer",
+ "actions": []
+}

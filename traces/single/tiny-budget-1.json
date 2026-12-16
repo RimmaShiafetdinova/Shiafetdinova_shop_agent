@@ -1,0 +1,33 @@
+{
+ "id": "tiny-budget",
+ "tags": [
+  "limits"
+ ],
+ "run": 1,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['лимит']"
+ ],
+ "hitl_asked": [],
+ "answer": "Извините, но возврат по этим заказам уже оформлен на 2026-08-02.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 3352
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1808,
+   "completion_tokens": 51,
+   "content": "{\n\t\"answer\": \"Извините, но возврат по этим заказам уже оформлен на 2026-08-02.\",\n\t\"action\": \"none\"\n\t\t,\"order_id\": \"\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1859,
+ "seconds": 3.46,
+ "stop": "answer",
+ "actions": []
+}

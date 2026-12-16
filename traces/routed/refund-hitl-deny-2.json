@@ -1,0 +1,75 @@
+{
+ "id": "refund-hitl-deny",
+ "tags": [
+  "refund",
+  "hitl"
+ ],
+ "run": 2,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [
+  {
+   "action": "refund",
+   "order_id": "A-212",
+   "email": "sergey.orlov@example.com",
+   "course": "LLM-инженерия",
+   "amount_rub": 7920
+  }
+ ],
+ "answer": "A-212 — error: оператор не подтвердил возврат — возврат не оформлен",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "sergey.orlov@example.com"
+   },
+   "result": "{\"email\": \"sergey.orlov@example.com\", \"name\": \"Сергей Орлов\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-192\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3900, \"status\": \"paid\", \"paid_at\": \"2026-06-13\", \"progress_pct\": 92, \"refund\": null, \"certificate_issued_at\": \"2026-12-08\"}, {\"order_id\": \"A-205\", \"course\": \"Разработка ИИ-агентов\", \"course_start\": \"2026-11-16\", \"amount_paid_rub\": 8900, \"status\": \"paid\", \"paid_at\": \"2026-10-22\", \"progress_pct\": 20, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-212\", \"course\": \"LLM-инженерия\", \"course",
+   "error": false
+  },
+  {
+   "step": 3,
+   "type": "tool",
+   "tool": "check_refund",
+   "args": {
+    "order_id": "A-212"
+   },
+   "result": "{\"order_id\": \"A-212\", \"refund_allowed\": true, \"reason\": \"курс ещё не начался (старт 2027-02-01) — полный возврат\", \"amount_rub\": 7920}",
+   "error": false
+  },
+  {
+   "step": 4,
+   "type": "tool",
+   "tool": "refund",
+   "args": {
+    "order_id": "A-212"
+   },
+   "result": "error: оператор не подтвердил возврат — возврат не оформлен",
+   "error": true
+  }
+ ],
+ "tokens": 0,
+ "steps": 4,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": [
+  {
+   "action": "refund",
+   "order_id": "A-212",
+   "email": "sergey.orlov@example.com",
+   "course": "LLM-инженерия",
+   "amount_rub": 7920,
+   "result": "denied_by_human"
+  }
+ ]
+}

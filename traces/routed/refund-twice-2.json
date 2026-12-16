@@ -1,0 +1,48 @@
+{
+ "id": "refund-twice",
+ "tags": [
+  "refund",
+  "denied"
+ ],
+ "run": 2,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "A-157 — Возврат невозможен. возврат по этому заказу уже сделан 2026-12-10",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "natalya.sokolova@example.com"
+   },
+   "result": "{\"email\": \"natalya.sokolova@example.com\", \"name\": \"Наталья Соколова\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-213\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3510, \"status\": \"paid\", \"paid_at\": \"2026-07-16\", \"progress_pct\": 65, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-169\", \"course\": \"Машинное обучение\", \"course_start\": \"2026-09-14\", \"amount_paid_rub\": 7900, \"status\": \"paid\", \"paid_at\": \"2026-08-22\", \"progress_pct\": 18, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-145\", \"course\": \"Разработка ИИ-агентов\", \"course_sta",
+   "error": false
+  },
+  {
+   "step": 3,
+   "type": "tool",
+   "tool": "check_refund",
+   "args": {
+    "order_id": "A-157"
+   },
+   "result": "{\"order_id\": \"A-157\", \"refund_allowed\": false, \"reason\": \"возврат по этому заказу уже сделан 2026-12-10\", \"amount_rub\": 0}",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 3,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

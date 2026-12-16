@@ -1,0 +1,48 @@
+{
+ "id": "refund-paid-early",
+ "tags": [
+  "refund",
+  "denied"
+ ],
+ "run": 1,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "A-119 — Возврат невозможен. курс уже начался 2026-12-07, а заказ оплачен 2026-11-29 — раньше 2026-12-01, возврата нет",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "nikita.sokolov@example.com"
+   },
+   "result": "{\"email\": \"nikita.sokolov@example.com\", \"name\": \"Никита Соколов\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-163\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3510, \"status\": \"refunded\", \"paid_at\": \"2026-06-11\", \"progress_pct\": 0, \"refund\": {\"date\": \"2026-06-17\", \"amount_rub\": 3510}, \"certificate_issued_at\": null}, {\"order_id\": \"A-155\", \"course\": \"Машинное обучение\", \"course_start\": \"2026-09-14\", \"amount_paid_rub\": 7900, \"status\": \"paid\", \"paid_at\": \"2026-07-18\", \"progress_pct\": 72, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-122\", \"cour",
+   "error": false
+  },
+  {
+   "step": 3,
+   "type": "tool",
+   "tool": "check_refund",
+   "args": {
+    "order_id": "A-119"
+   },
+   "result": "{\"order_id\": \"A-119\", \"refund_allowed\": false, \"reason\": \"курс уже начался 2026-12-07, а заказ оплачен 2026-11-29 — раньше 2026-12-01, возврата нет\", \"amount_rub\": 0}",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 3,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

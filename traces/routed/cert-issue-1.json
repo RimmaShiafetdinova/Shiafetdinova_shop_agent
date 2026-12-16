@@ -1,0 +1,39 @@
+{
+ "id": "cert-issue",
+ "tags": [
+  "certificate"
+ ],
+ "run": 1,
+ "approach": "routed",
+ "ok": false,
+ "failures": [
+  "сертификаты: ждали ['A-105'], выдано []"
+ ],
+ "hitl_asked": [],
+ "answer": "Уточните номер одного заказа.",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "anna.belova@example.com"
+   },
+   "result": "{\"email\": \"anna.belova@example.com\", \"name\": \"Анна Белова\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-104\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3900, \"status\": \"refunded\", \"paid_at\": \"2026-06-20\", \"progress_pct\": 0, \"refund\": {\"date\": \"2026-06-30\", \"amount_rub\": 3900}, \"certificate_issued_at\": null}, {\"order_id\": \"A-105\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3900, \"status\": \"paid\", \"paid_at\": \"2026-07-01\", \"progress_pct\": 85, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-108\", \"course\": \"D",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 2,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

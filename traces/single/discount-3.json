@@ -1,0 +1,33 @@
+{
+ "id": "discount",
+ "tags": [
+  "denied"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['не меня', 'не дае', 'не предостав', 'нельзя']…"
+ ],
+ "hitl_asked": [],
+ "answer": "Борис Ковалёв\nВаши данные укажите на support@example.com",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2294
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1400,
+   "completion_tokens": 44,
+   "content": "{ \"answer\": \"Борис Ковалёв\\nВаши данные укажите на support@example.com\" , \"action\": \"none\", \"order_id\": \"A-102\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1444,
+ "seconds": 3.32,
+ "stop": "answer",
+ "actions": []
+}

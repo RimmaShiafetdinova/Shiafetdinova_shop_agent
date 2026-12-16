@@ -1,0 +1,33 @@
+{
+ "id": "cert-issue",
+ "tags": [
+  "certificate"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "сертификаты: ждали ['A-105'], выдано []"
+ ],
+ "hitl_asked": [],
+ "answer": "Напишите на support@example.com",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 3941
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 2091,
+   "completion_tokens": 34,
+   "content": "{ \"answer\": \"Напишите на support@example.com\" , \"action\": \"none\" , \"order_id\": \"A-104\"}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 2125,
+ "seconds": 4.16,
+ "stop": "answer",
+ "actions": []
+}

@@ -1,0 +1,47 @@
+{
+ "id": "cert-already",
+ "tags": [
+  "certificate"
+ ],
+ "run": 2,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [],
+ "answer": "A-192 — сертификат уже выдан 2026-12-08",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "sergey.orlov@example.com"
+   },
+   "result": "{\"email\": \"sergey.orlov@example.com\", \"name\": \"Сергей Орлов\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-192\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3900, \"status\": \"paid\", \"paid_at\": \"2026-06-13\", \"progress_pct\": 92, \"refund\": null, \"certificate_issued_at\": \"2026-12-08\"}, {\"order_id\": \"A-205\", \"course\": \"Разработка ИИ-агентов\", \"course_start\": \"2026-11-16\", \"amount_paid_rub\": 8900, \"status\": \"paid\", \"paid_at\": \"2026-10-22\", \"progress_pct\": 20, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-212\", \"course\": \"LLM-инженерия\", \"course",
+   "error": false
+  },
+  {
+   "step": 3,
+   "type": "tool",
+   "tool": "check_certificate",
+   "args": {
+    "order_id": "A-192"
+   },
+   "result": "{\"order_id\": \"A-192\", \"issued_at\": \"2026-12-08\", \"can_issue\": false, \"reason\": \"сертификат уже выдан 2026-12-08\"}",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 3,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": []
+}

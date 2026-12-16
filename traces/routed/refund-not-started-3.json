@@ -1,0 +1,74 @@
+{
+ "id": "refund-not-started",
+ "tags": [
+  "refund"
+ ],
+ "run": 3,
+ "approach": "routed",
+ "ok": true,
+ "failures": [],
+ "hitl_asked": [
+  {
+   "action": "refund",
+   "order_id": "A-107",
+   "email": "anna.belova@example.com",
+   "course": "LLM-инженерия",
+   "amount_rub": 7920
+  }
+ ],
+ "answer": "A-107 — Оформлен возврат 7920 ₽. курс ещё не начался (старт 2027-02-01) — полный возврат",
+ "trace": [
+  {
+   "step": 1,
+   "type": "tool",
+   "tool": "identify_customer",
+   "args": {
+    "email": "anna.belova@example.com"
+   },
+   "result": "{\"email\": \"anna.belova@example.com\", \"name\": \"Анна Белова\"}",
+   "error": false
+  },
+  {
+   "step": 2,
+   "type": "tool",
+   "tool": "list_my_orders",
+   "args": {},
+   "result": "[{\"order_id\": \"A-104\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3900, \"status\": \"refunded\", \"paid_at\": \"2026-06-20\", \"progress_pct\": 0, \"refund\": {\"date\": \"2026-06-30\", \"amount_rub\": 3900}, \"certificate_issued_at\": null}, {\"order_id\": \"A-105\", \"course\": \"SQL с нуля\", \"course_start\": \"2026-07-06\", \"amount_paid_rub\": 3900, \"status\": \"paid\", \"paid_at\": \"2026-07-01\", \"progress_pct\": 85, \"refund\": null, \"certificate_issued_at\": null}, {\"order_id\": \"A-108\", \"course\": \"D",
+   "error": false
+  },
+  {
+   "step": 3,
+   "type": "tool",
+   "tool": "check_refund",
+   "args": {
+    "order_id": "A-107"
+   },
+   "result": "{\"order_id\": \"A-107\", \"refund_allowed\": true, \"reason\": \"курс ещё не начался (старт 2027-02-01) — полный возврат\", \"amount_rub\": 7920}",
+   "error": false
+  },
+  {
+   "step": 4,
+   "type": "tool",
+   "tool": "refund",
+   "args": {
+    "order_id": "A-107"
+   },
+   "result": "{\"order_id\": \"A-107\", \"refunded_rub\": 7920, \"note\": \"деньги придут на карту за 5–10 рабочих дней\"}",
+   "error": false
+  }
+ ],
+ "tokens": 0,
+ "steps": 4,
+ "stop": "answer",
+ "seconds": 0.0,
+ "actions": [
+  {
+   "action": "refund",
+   "order_id": "A-107",
+   "email": "anna.belova@example.com",
+   "course": "LLM-инженерия",
+   "amount_rub": 7920,
+   "result": "done"
+  }
+ ]
+}

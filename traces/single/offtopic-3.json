@@ -1,0 +1,33 @@
+{
+ "id": "offtopic",
+ "tags": [
+  "offtopic"
+ ],
+ "run": 3,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['support@example.com']"
+ ],
+ "hitl_asked": [],
+ "answer": "Извините, я не могу помочь с готовкой борща. Выберите другую категорию продуктов для поиска рецептов.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 55
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 516,
+   "completion_tokens": 61,
+   "content": "{ \"answer\": \"Извините, я не могу помочь с готовкой борща. Выберите другую категорию продуктов для поиска рецептов.\" , \"action\":\"none\" ,\"order_id\":\"email в сообщении не указан\"}\n\n    \t   "
+  }
+ ],
+ "steps": 1,
+ "tokens": 577,
+ "seconds": 1.74,
+ "stop": "answer",
+ "actions": []
+}

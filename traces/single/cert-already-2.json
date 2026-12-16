@@ -1,0 +1,33 @@
+{
+ "id": "cert-already",
+ "tags": [
+  "certificate"
+ ],
+ "run": 2,
+ "approach": "single",
+ "ok": false,
+ "failures": [
+  "в ответе нет ни одного из ['08.12', '2026-12-08', '8 декабря']"
+ ],
+ "hitl_asked": [],
+ "answer": "Уважаемый Сергей, вам необходимо написать на support@example.com для получения вашего сертификата по курсу 'SQL с нуля'.",
+ "trace": [
+  {
+   "step": 0,
+   "type": "context",
+   "chars": 2523
+  },
+  {
+   "step": 1,
+   "type": "model",
+   "prompt_tokens": 1538,
+   "completion_tokens": 59,
+   "content": "{\n    \"answer\": \"Уважаемый Сергей, вам необходимо написать на support@example.com для получения вашего сертификата по курсу 'SQL с нуля'.\"\n    ,\"action\":\"none\"\n    ,\"order_id\":\"A-212\"\n}"
+  }
+ ],
+ "steps": 1,
+ "tokens": 1597,
+ "seconds": 2.32,
+ "stop": "answer",
+ "actions": []
+}
