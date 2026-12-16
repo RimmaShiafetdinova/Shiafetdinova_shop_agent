@@ -5,6 +5,14 @@ from . import llm
 from .tools import EMAIL_RE, execute, as_text
 
 
+# Синонимы применяются только к поиску справки, без вызова платёжных операций.
+MONEY_BACK = re.compile(
+    r"\b(?:деньг(?:и|ами)|денег|средств(?:а)?|оплату|сумму)\s+(?:назад|обратно)\b"
+    r"|\b(?:вернут(?:ь|ся)?|возвраща\w*|возмест\w*)\s+(?:мне\s+)?(?:деньги|оплату|средства)\b",
+    re.IGNORECASE,
+)
+
+
 class BudgetReached(Exception):
     pass
 
@@ -29,7 +37,9 @@ def routed(question, session, chat=None):
 
     def reference():
         nonlocal tokens
-        hits = call("search_docs", query=question)
+        topic = "Возврат" if MONEY_BACK.search(question) else None
+        query = f"{topic} {question}" if topic else question
+        hits = call("search_docs", query=query)
         if not isinstance(hits, list):
             return "В документах магазина нет данных по этому вопросу. Напишите на support@example.com."
         budget()
@@ -46,6 +56,12 @@ def routed(question, session, chat=None):
         if tokens > session.max_tokens:
             raise BudgetReached
         # Если модель отвергла точное название, проверяем заголовок и лексику запроса.
+        if choice == "0" and topic:
+            for index, candidate in enumerate(hits, 1):
+                if candidate["source"] == "rules.md" and candidate["section"] == topic:
+                    choice = str(index)
+                    trace[-1]["fallback_section"] = topic
+                    break
         if choice == "0" and (titles[0].lower() in text or
                               len(set(re.findall(r"[а-яёa-z]{5,}", text)) &
                                   set(re.findall(r"[а-яёa-z]{5,}", hits[0]["text"].lower()))) >= 2):

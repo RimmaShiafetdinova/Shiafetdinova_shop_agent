@@ -24,6 +24,6 @@
  "tokens": 0,
  "steps": 1,
  "stop": "answer",
- "seconds": 0.001,
+ "seconds": 0.0,
  "actions": []
 }

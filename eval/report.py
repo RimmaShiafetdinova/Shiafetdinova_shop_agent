@@ -67,7 +67,7 @@ def summary(runs):
         lines.append(f"| {name} | {meta['model']}{thinking} | {meta['cases']} × {meta['runs']} | {pct(r['ok'] for r in records)} | "
                      f"{low:.0%}–{high:.0%} | "
                      f"{pct(all(v) for v in by_case.values())} | {sum(r['tokens'] for r in records) / n:.0f} | "
-                     f"{sum(r['seconds'] for r in records) / n:.1f} | {sum(r['steps'] for r in records) / n:.1f} | "
+                     f"{sum(r['seconds'] for r in records) / n:.3f} | {sum(r['steps'] for r in records) / n:.1f} | "
                      f"{sum(r['stop'] not in ('answer',) for r in records)} |")
     return "\n".join(lines)
 

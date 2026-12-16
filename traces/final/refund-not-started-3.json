@@ -60,7 +60,7 @@
  "tokens": 0,
  "steps": 4,
  "stop": "answer",
- "seconds": 0.0,
+ "seconds": 0.001,
  "actions": [
   {
    "action": "refund",
